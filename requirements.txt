@@ -10,7 +10,7 @@ asgiref==3.13.0
 certifi==2026.10.23
 coverage==7.17.0
 CurrencyConverter==0.18.22
-Django==5.2.18
+Django==5.2.20
 django-cors-headers==4.9.0
 django-modeltranslation==0.19.12
 djangorestframework==3.18.3
